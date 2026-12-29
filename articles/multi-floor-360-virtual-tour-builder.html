@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Google Consent Mode v2 Default -->
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        var _tpConsent = null;
+        try { _tpConsent = localStorage.getItem('tracepano_cookie_consent'); } catch (e) {}
+        gtag('consent', 'default', {
+            analytics_storage: _tpConsent === 'accepted' ? 'granted' : 'denied',
+            ad_storage: 'denied',
+            ad_user_data: 'denied',
+            ad_personalization: 'denied'
+        });
+    </script>
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-P4CNVDWJ');</script>
+    <!-- End Google Tag Manager -->
+    <title>Multi-Floor 360° Virtual Tour Builder with Google Street View Sync | Tracepano</title>
+    <meta name="description" content="Build multi-floor 360° virtual tours with Google Street View pose.level mapping, custom floorplan (kroki) minimaps, drag-and-drop scene links, info hotspots, and smart single-scene revisions.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://tracepano.com/articles/multi-floor-360-virtual-tour-builder.html">
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Tracepano">
+    <meta property="og:title" content="Multi-Floor 360° Virtual Tour Builder with Google Street View Sync | Tracepano">
+    <meta property="og:description" content="Multi-floor 360° scenes, Google Street View pose.level sync, custom floorplan minimaps, interactive links, info hotspots, and smart single-scene revisions.">
+    <meta property="og:url" content="https://tracepano.com/articles/multi-floor-360-virtual-tour-builder.html">
+    <meta property="og:image" content="https://tracepano.com/assets/img/devices.png">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Multi-Floor 360° Virtual Tour Builder with Google Street View Sync | Tracepano">
+    <meta name="twitter:description" content="Multi-floor 360° scenes, Google Street View pose.level sync, custom floorplan minimaps, interactive links, info hotspots, and smart single-scene revisions.">
+    <meta name="twitter:image" content="https://tracepano.com/assets/img/devices.png">
+
+    <link rel="icon" type="image/x-icon" href="../assets/img/favicon.ico">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css">
+    <!-- Matomo -->
+    <script>
+        var _paq = window._paq = window._paq || [];
+        _paq.push(['requireCookieConsent']);
+        if (_tpConsent === 'accepted') { _paq.push(['setCookieConsentGiven']); }
+        _paq.push(['trackPageView']);
+        _paq.push(['enableLinkTracking']);
+        (function () {
+            var u = "https://analytics.atakanozban.com/";
+            _paq.push(['setTrackerUrl', u + 'matomo.php']);
+            _paq.push(['setSiteId', '7']);
+            var d = document, g = d.createElement('script'), s = d.getElementsByTagName('script')[0];
+            g.async = true; g.src = u + 'matomo.js'; s.parentNode.insertBefore(g, s);
+        })();
+    </script>
+    <!-- End Matomo Code -->
+    <link rel="stylesheet" href="../style.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "Multi-Floor 360° Virtual Tour Builder with Google Street View Sync",
+          "description": "How Tracepano lets photographers and agencies build multi-floor 360-degree virtual tours with custom floorplan minimaps, interactive links, and direct Google Street View publishing.",
+          "datePublished": "2026-12-29",
+          "dateModified": "2026-12-29",
+          "author": { "@type": "Organization", "name": "Tracepano" },
+          "publisher": { "@type": "Organization", "name": "Tracepano" },
+          "mainEntityOfPage": "https://tracepano.com/articles/multi-floor-360-virtual-tour-builder.html"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://tracepano.com/" },
+            { "@type": "ListItem", "position": 2, "name": "Articles", "item": "https://tracepano.com/articles/" },
+            { "@type": "ListItem", "position": 3, "name": "Multi-Floor 360° Virtual Tour Builder", "item": "https://tracepano.com/articles/multi-floor-360-virtual-tour-builder.html" }
+          ]
+        }
+      ]
+    }
+    </script>
+</head>
+
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P4CNVDWJ"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <nav class="navbar navbar-expand-lg bg-dark py-4" data-bs-theme="dark">
+        <div class="container">
+            <a href="../index.html"><img src="../assets/img/tracepano.png" alt="Tracepano" class="navbar-logo ms-lg-0"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav nav-fill ms-auto px-4 pt-lg-0 gap-lg-3 fw-semibold">
+                    <li class="nav-item"><a class="nav-link active" href="../what-is-tracepano.html">What is Tracepano?</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="../features.html">Features</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="../use-cases.html">Use Cases</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="../faq.html">FAQ</a></li>
+                    <li class="nav-item"><a href="../contact.html"><button type="button" class="btn btn-primary px-3 py-2 fw-semibold">Contact Us</button></a></li>
+                    <li class="nav-item"><a href="../contact.html"><button type="button" class="btn btn-success px-3 py-2 fw-semibold">Request Demo</button></a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <nav aria-label="breadcrumb" class="mb-3">
+            <ol class="breadcrumb small">
+                <li class="breadcrumb-item"><a href="../index.html" class="text-decoration-none">Home</a></li>
+                <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none">Articles</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Multi-Floor 360° Virtual Tour Builder</li>
+            </ol>
+        </nav>
+
+        <div class="row g-5">
+            <article class="col-lg-8">
+                <p class="text-uppercase text-primary fw-semibold small mb-2">Virtual Tour Engine</p>
+                <h1 class="fw-bold text-dark mb-3">Multi-Floor 360° Virtual Tour Builder with Google Street View Sync</h1>
+                <p class="lead text-secondary mb-4">
+                    Building an indoor 360° tour for a restaurant, hotel, or multi-story venue should feel effortless
+                    inside your browser—and the floor switcher you build should show up both in your client portfolio
+                    and directly on Google Maps.
+                </p>
+
+                <h2 class="h4 fw-bold mt-4 mb-3">1. Real Multi-Floor Support Mapped to Google <code>pose.level</code></h2>
+                <p>
+                    Managing floors as plain labels in a custom viewer leaves Google Maps flat. Tracepano lets you
+                    organize scenes across structured floors (such as Basement, Ground, 1st Floor, and 2nd Floor) and
+                    automatically maps them to Google Street View <code>pose.level</code> metadata during publish.
+                </p>
+                <p>
+                    That way, visitors get a synchronized floor selector whether they explore the tour inside your
+                    Tracepano portfolio or directly on Google Maps.
+                </p>
+
+                <h2 class="h4 fw-bold mt-4 mb-3">2. Floorplan (Kroki) Minimaps, PiP &amp; Split Layouts</h2>
+                <p>
+                    Inside Tracepano Studio, you can position every 360° scene on either an interactive Google Map or a
+                    custom uploaded floorplan (kroki) image. On the public viewer, visitors can toggle between the live
+                    map and your floorplan schematic while switching between <strong>Picture-in-Picture</strong> and
+                    <strong>Split</strong> layouts.
+                </p>
+
+                <h2 class="h4 fw-bold mt-4 mb-3">3. Direct-Manipulation Navigation Links &amp; Info Hotspots</h2>
+                <p>
+                    Switch into Tour Edit Mode to link scenes visually with drag-and-drop navigation arrows—no raw angle
+                    guesswork required:
+                </p>
+                <ul>
+                    <li class="mb-2"><strong>Custom arrival look directions:</strong> Set the exact yaw and pitch visitors face immediately after stepping into the next scene.</li>
+                    <li class="mb-2"><strong>Interactive info hotspots:</strong> Attach menus, room details, prices, or external links directly inside any 360° panorama.</li>
+                    <li class="mb-2"><strong>Scene categories &amp; ambient audio:</strong> Group rooms (e.g., Dining, Terrace, Upper Floor) and attach optional background music per tour.</li>
+                    <li class="mb-2"><strong>Automatic SQLite saving:</strong> Every link, hotspot, and scene arrangement saves seamlessly in the background without relying on fragile browser storage.</li>
+                </ul>
+
+                <h2 class="h4 fw-bold mt-4 mb-3">4. Direct Google Street View Publishing &amp; Smart Single-Scene Revisions</h2>
+                <p>
+                    Instead of exporting files into a separate uploader, Tracepano publishes your tour directly to the
+                    Google Street View Publish API with verified <strong>Google Place</strong> assignment so photos are
+                    linked to the right business—never orphaned as "Unknown place."
+                </p>
+                <div class="table-responsive my-3">
+                    <table class="table table-bordered align-middle">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Sync Option</th>
+                                <th>When to Use It</th>
+                                <th>What Happens</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Only changed scenes</strong> (Auto-detect)</td>
+                                <td>Tweaking a blur, logo, heading, or link on 1–2 scenes</td>
+                                <td>Uploads only modified scenes (or patches metadata with zero image upload), updates affected neighbors, and skips unchanged scenes.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Re-upload &amp; replace all scenes</strong></td>
+                                <td>Full visual refresh or cleaning up previous duplicates</td>
+                                <td>Uploads fresh panoramas, verifies deletion of old &amp; duplicate tour photos via <code>photos:batchDelete</code>, and protects historical photos.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>
+                    Background jobs can be canceled at any time, and with <strong>Publish to portfolio when live on Google Maps</strong>
+                    enabled, Tracepano keeps your tour unlisted while Google processes it—then automatically adds it to
+                    your public portfolio once live.
+                </p>
+
+                <h2 class="h4 fw-bold mt-4 mb-3">Pair with In-Browser Panorama Editing</h2>
+                <p>
+                    Before hitting publish, paint privacy blurs, stamp your brand nadir logo, and level tilted horizons
+                    inside the same workspace. Read our guide on
+                    <a href="in-browser-360-privacy-blur-nadir-patching.html">In-Browser 360° Privacy Blur, Nadir Logo Patching &amp; Horizon Leveling</a>
+                    or <a href="../contact.html">request a live demo</a>.
+                </p>
+            </article>
+
+            <aside class="col-lg-4">
+                <div class="card shadow-sm mb-4">
+                    <div class="card-body p-4">
+                        <h2 class="h5 fw-bold mb-3">Request a Guided Demo</h2>
+                        <p class="text-secondary small mb-3">
+                            Walk through Tracepano's multi-floor tour builder, custom floorplan minimaps, and Google
+                            Street View sync live.
+                        </p>
+                        <a href="../contact.html" class="btn btn-success w-100 fw-semibold mb-2">Request Demo</a>
+                        <a href="../features.html" class="btn btn-outline-primary w-100 fw-semibold">View Features</a>
+                    </div>
+                </div>
+
+                <div class="card shadow-sm">
+                    <div class="card-body p-4">
+                        <h2 class="h6 text-uppercase text-muted fw-bold mb-3">Related Guides</h2>
+                        <ul class="list-unstyled d-flex flex-column gap-2 mb-0 small">
+                            <li><a href="in-browser-360-privacy-blur-nadir-patching.html" class="text-decoration-none">In-Browser 360° Privacy Blur &amp; Nadir Patching</a></li>
+                            <li><a href="google-street-view-studio-alternative.html" class="text-decoration-none">Google Street View Studio Alternative</a></li>
+                            <li><a href="gpx-route-viewer-with-street-view.html" class="text-decoration-none">GPX Route Viewer with 360° Street View</a></li>
+                            <li><a href="../use-cases.html" class="text-decoration-none">Explore Tracepano Use Cases</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <section class="section section-no-border pt-5 pb-5 mt-0 mb-0" style="background: #f2f5f7;">
+        <div class="container">
+            <div class="col-md-11 mx-auto">
+                <h2 class="text-center fw-semibold mb-3">Ready to build multi-floor 360° tours without desktop software?</h2>
+                <p class="text-center text-secondary mb-4">
+                    Explore the <a href="../features.html">Tracepano feature set</a> or book a live walkthrough.
+                </p>
+                <p class="text-center mb-0">
+                    <a href="../contact.html" class="btn btn-success px-4 py-2 fw-semibold">Request Demo</a>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <div class="bg-dark justify-content-center text-light" data-bs-theme="dark">
+        <hr class="border border-info border-1 opacity-100">
+        <div class="container">
+            <footer class="pt-5">
+                <div class="row gx-lg-5">
+                    <div class="col-10 col-lg-4 mb-5">
+                        <ul class="nav flex-column">
+                            <li class="nav-item mb-2"><a href="../index.html"><img src="../assets/img/tracepano.png" alt="Tracepano" class="img-fluid img-responsive w-75"></a></li>
+                            <li class="nav-item mb-2"><a href="../what-is-tracepano.html" class="nav-link p-0 text-body-secondary">Tracepano brings multi-floor 360° virtual tours, in-browser panorama editing, Google Street View publishing, and precision GPX route management into one lightweight browser workspace.</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-5 col-lg-auto ms-lg-auto mb-5 me-5">
+                        <h5 class="text-light">Browse</h5>
+                        <ul class="nav flex-column">
+                            <li class="nav-item mb-2"><a href="../index.html" class="nav-link p-0 text-body-secondary">Home</a></li>
+                            <li class="nav-item mb-2"><a href="../features.html" class="nav-link p-0 text-body-secondary">Features</a></li>
+                            <li class="nav-item mb-2"><a href="../what-is-tracepano.html" class="nav-link p-0 text-body-secondary">What is Tracepano?</a></li>
+                            <li class="nav-item mb-2"><a href="../faq.html" class="nav-link p-0 text-body-secondary">FAQ</a></li>
+                            <li class="nav-item mb-2"><a href="../use-cases.html" class="nav-link p-0 text-body-secondary">Use Cases</a></li>
+                            <li class="nav-item mb-2"><a href="../privacy.html" class="nav-link p-0 text-body-secondary">Privacy Policy</a></li>
+                            <li class="nav-item mb-2"><a href="../terms.html" class="nav-link p-0 text-body-secondary">Terms of Service</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-5 col-lg-auto mb-3 me-5">
+                        <h5 class="text-light">Articles</h5>
+                        <ul class="nav flex-column">
+                            <li class="nav-item mb-2"><a href="index.html" class="nav-link p-0 text-body-secondary">All Articles</a></li>
+                            <li class="nav-item mb-2"><a href="multi-floor-360-virtual-tour-builder.html" class="nav-link p-0 text-body-secondary">Multi-Floor 360° Virtual Tours</a></li>
+                            <li class="nav-item mb-2"><a href="in-browser-360-privacy-blur-nadir-patching.html" class="nav-link p-0 text-body-secondary">360° Privacy Blur &amp; Nadir Patcher</a></li>
+                            <li class="nav-item mb-2"><a href="google-street-view-studio-alternative.html" class="nav-link p-0 text-body-secondary">Street View Studio Alternative</a></li>
+                            <li class="nav-item mb-2"><a href="gpx-route-viewer-with-street-view.html" class="nav-link p-0 text-body-secondary">GPX Route Viewer &amp; Street View</a></li>
+                            <li class="nav-item mb-2"><a href="byok-google-maps-spatial-hosting.html" class="nav-link p-0 text-body-secondary">BYOK Google Maps Hosting</a></li>
+                            <li class="nav-item mb-2"><a href="field-mapping-gpx-organization.html" class="nav-link p-0 text-body-secondary">Field Mapping GPX Organization</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-6 col-lg-auto mb-3 me-5">
+                        <h5 class="text-light">Contact Us</h5>
+                        <ul class="nav"><li class="nav-item mb-2 d-block"><a href="../contact.html" class="nav-link p-0 text-body-secondary">Get in Touch</a></li></ul>
+                        <ul class="nav"><li class="nav-item mb-2 d-block"><span class="nav-link p-0 text-body-secondary">Pécs, Hungary</span></li></ul>
+                        <ul class="nav mt-3">
+                            <li class="nav-item"><a href="https://instagram.com/#" class="text-white" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+                            <li class="nav-item"><a href="https://youtube.com/#" class="text-white" aria-label="YouTube"><i class="fa-brands fa-youtube ms-3"></i></a></li>
+                            <li class="nav-item"><a href="https://mastodon.social/#" class="text-white" aria-label="Mastodon"><i class="fa-brands fa-mastodon ms-3"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="d-flex flex-column flex-sm-row justify-content-between pt-4 pb-2 border-top text-light">
+                    <p>© 2026 Tracepano. All rights reserved.</p>
+                    <ul class="list-unstyled d-flex"><li class="ms-3"><a href="https://tracepano.com" class="text-decoration-none text-light">tracepano.com</a></li></ul>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+    <script src="../assets/js/cookie-consent.js" defer></script>
+</body>
+
+</html>

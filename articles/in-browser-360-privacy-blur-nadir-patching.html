@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Google Consent Mode v2 Default -->
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        var _tpConsent = null;
+        try { _tpConsent = localStorage.getItem('tracepano_cookie_consent'); } catch (e) {}
+        gtag('consent', 'default', {
+            analytics_storage: _tpConsent === 'accepted' ? 'granted' : 'denied',
+            ad_storage: 'denied',
+            ad_user_data: 'denied',
+            ad_personalization: 'denied'
+        });
+    </script>
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-P4CNVDWJ');</script>
+    <!-- End Google Tag Manager -->
+    <title>In-Browser 360° Privacy Blur, Nadir Logo Patching &amp; Horizon Leveling | Tracepano</title>
+    <meta name="description" content="Paint brush-style privacy blurs, stamp uncropped nadir logos, auto-level horizons, and grade 360° panoramas directly in the browser—baked cleanly for both your portfolio and Google Street View.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://tracepano.com/articles/in-browser-360-privacy-blur-nadir-patching.html">
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Tracepano">
+    <meta property="og:title" content="In-Browser 360° Privacy Blur, Nadir Logo Patching &amp; Horizon Leveling | Tracepano">
+    <meta property="og:description" content="Brush-style privacy blurs, aspect-preserving nadir logos, one-click Auto-Level All, and color grading baked cleanly into published 360° panoramas.">
+    <meta property="og:url" content="https://tracepano.com/articles/in-browser-360-privacy-blur-nadir-patching.html">
+    <meta property="og:image" content="https://tracepano.com/assets/img/devices.png">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="In-Browser 360° Privacy Blur, Nadir Logo Patching &amp; Horizon Leveling | Tracepano">
+    <meta name="twitter:description" content="Brush-style privacy blurs, aspect-preserving nadir logos, one-click Auto-Level All, and color grading baked cleanly into published 360° panoramas.">
+    <meta name="twitter:image" content="https://tracepano.com/assets/img/devices.png">
+
+    <link rel="icon" type="image/x-icon" href="../assets/img/favicon.ico">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css">
+    <!-- Matomo -->
+    <script>
+        var _paq = window._paq = window._paq || [];
+        _paq.push(['requireCookieConsent']);
+        if (_tpConsent === 'accepted') { _paq.push(['setCookieConsentGiven']); }
+        _paq.push(['trackPageView']);
+        _paq.push(['enableLinkTracking']);
+        (function () {
+            var u = "https://analytics.atakanozban.com/";
+            _paq.push(['setTrackerUrl', u + 'matomo.php']);
+            _paq.push(['setSiteId', '7']);
+            var d = document, g = d.createElement('script'), s = d.getElementsByTagName('script')[0];
+            g.async = true; g.src = u + 'matomo.js'; s.parentNode.insertBefore(g, s);
+        })();
+    </script>
+    <!-- End Matomo Code -->
+    <link rel="stylesheet" href="../style.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "In-Browser 360° Privacy Blur, Nadir Logo Patching & Horizon Leveling",
+          "description": "How Tracepano Studio replaces slow desktop equirectangular editors with brush-style privacy blur, uncropped nadir logos, auto-leveling, and GPano-safe publishing.",
+          "datePublished": "2026-12-29",
+          "dateModified": "2026-12-29",
+          "author": { "@type": "Organization", "name": "Tracepano" },
+          "publisher": { "@type": "Organization", "name": "Tracepano" },
+          "mainEntityOfPage": "https://tracepano.com/articles/in-browser-360-privacy-blur-nadir-patching.html"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://tracepano.com/" },
+            { "@type": "ListItem", "position": 2, "name": "Articles", "item": "https://tracepano.com/articles/" },
+            { "@type": "ListItem", "position": 3, "name": "In-Browser 360° Privacy Blur & Nadir Patching", "item": "https://tracepano.com/articles/in-browser-360-privacy-blur-nadir-patching.html" }
+          ]
+        }
+      ]
+    }
+    </script>
+</head>
+
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P4CNVDWJ"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <nav class="navbar navbar-expand-lg bg-dark py-4" data-bs-theme="dark">
+        <div class="container">
+            <a href="../index.html"><img src="../assets/img/tracepano.png" alt="Tracepano" class="navbar-logo ms-lg-0"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav nav-fill ms-auto px-4 pt-lg-0 gap-lg-3 fw-semibold">
+                    <li class="nav-item"><a class="nav-link active" href="../what-is-tracepano.html">What is Tracepano?</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="../features.html">Features</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="../use-cases.html">Use Cases</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="../faq.html">FAQ</a></li>
+                    <li class="nav-item"><a href="../contact.html"><button type="button" class="btn btn-primary px-3 py-2 fw-semibold">Contact Us</button></a></li>
+                    <li class="nav-item"><a href="../contact.html"><button type="button" class="btn btn-success px-3 py-2 fw-semibold">Request Demo</button></a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <nav aria-label="breadcrumb" class="mb-3">
+            <ol class="breadcrumb small">
+                <li class="breadcrumb-item"><a href="../index.html" class="text-decoration-none">Home</a></li>
+                <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none">Articles</a></li>
+                <li class="breadcrumb-item active" aria-current="page">360° Privacy Blur &amp; Nadir Patching</li>
+            </ol>
+        </nav>
+
+        <div class="row g-5">
+            <article class="col-lg-8">
+                <p class="text-uppercase text-success fw-semibold small mb-2">360° Studio Editing</p>
+                <h1 class="fw-bold text-dark mb-3">In-Browser 360° Privacy Blur, Nadir Logo Patching &amp; Horizon Leveling</h1>
+                <p class="lead text-secondary mb-4">
+                    Round-tripping dozens of equirectangular panoramas through desktop image editors just to blur a
+                    license plate, drop a tripod logo, or straighten a tilted horizon wastes hours. Tracepano Studio
+                    handles all three directly in your browser and bakes them cleanly into every published panorama.
+                </p>
+
+                <h2 class="h4 fw-bold mt-4 mb-3">1. Brush-Style Privacy Blur Baked Right Into Pixels</h2>
+                <p>
+                    Instead of clicking static circles one by one, Tracepano Studio gives you a responsive
+                    <strong>Privacy Blur brush</strong> directly over the 360° viewport:
+                </p>
+                <ul>
+                    <li class="mb-2"><strong>Drag to paint:</strong> Resize brush width and blur strength in real time with smooth WebGL preview.</li>
+                    <li class="mb-2"><strong>No unblurred flicker:</strong> Blurs are baked directly into the served panorama pixels, so blurred faces and plates never flash unblurred while transitioning between scenes.</li>
+                    <li class="mb-2"><strong>Consistent on Google Maps:</strong> When you sync to Google Street View, the exact blurred image is uploaded so your privacy redactions carry over.</li>
+                </ul>
+
+                <h2 class="h4 fw-bold mt-4 mb-3">2. Aspect-Preserving Nadir &amp; Spherical Logo Patcher</h2>
+                <p>
+                    Wide rectangular brand logos often get cropped or distorted when projected onto the bottom of a
+                    sphere. Tracepano Studio's Patcher uses unified angular scaling and aspect-preserving
+                    <code>contain</code> rendering across the Studio preview, your public Tracepano portfolio, and the
+                    baked JPEG uploaded to Google Maps.
+                </p>
+                <p>
+                    Logos remain anchored to their world-space orientation rather than spinning with the viewer's
+                    camera, with optional presets for Bottom (nadir), Top (zenith), Front, Back, Left, and Right, plus
+                    coverage, rotation, and invert controls.
+                </p>
+
+                <h2 class="h4 fw-bold mt-4 mb-3">3. Independent Horizon Leveling &amp; Color Grading</h2>
+                <p>
+                    Tilted shots from handheld monopods or moving mounts disrupt immersion immediately. Tracepano
+                    Studio separates <strong>Tilt (Roll)</strong>, <strong>Pitch</strong>, and <strong>Compass (Yaw)</strong>
+                    controls so fixing a tilted horizon never twists the wrong axis.
+                </p>
+                <ul>
+                    <li class="mb-2"><strong>One-click <code>Auto-Level All</code>:</strong> Queues automatic leveling across your scenes with a live cancelable progress bar showing completed and remaining frames.</li>
+                    <li class="mb-2"><strong>Color &amp; Tone grading:</strong> Balance brightness, contrast, saturation, warmth, and sharpness per scene—or copy grades across an entire tour or route.</li>
+                </ul>
+
+                <h2 class="h4 fw-bold mt-4 mb-3">4. SQLite Auto-Save, GPano XMP &amp; Targeted Sync</h2>
+                <p>
+                    Every edit auto-saves cleanly to SQLite so you can close the tab and resume right where you left
+                    off. When rendering for Google Street View, Tracepano automatically normalizes panorama dimensions
+                    and injects complete <code>GPano</code> XMP metadata. Best of all, if you tweak a blur on just one
+                    scene, Tracepano detects that exact scene and revises only it—leaving the rest of your tour intact.
+                </p>
+
+                <h2 class="h4 fw-bold mt-4 mb-3">See Tracepano Studio in Action</h2>
+                <p>
+                    Combine these editing tools with our
+                    <a href="multi-floor-360-virtual-tour-builder.html">Multi-Floor 360° Virtual Tour Builder</a>
+                    or <a href="gpx-route-viewer-with-street-view.html">GPX Route Viewer</a>. Want a walkthrough on
+                    your own imagery? <a href="../contact.html">Request a demo</a>.
+                </p>
+            </article>
+
+            <aside class="col-lg-4">
+                <div class="card shadow-sm mb-4">
+                    <div class="card-body p-4">
+                        <h2 class="h5 fw-bold mb-3">Request a Guided Demo</h2>
+                        <p class="text-secondary small mb-3">
+                            Test brush-style Privacy Blur, nadir logo patching, Auto-Level All, and color grading inside
+                            Tracepano Studio.
+                        </p>
+                        <a href="../contact.html" class="btn btn-success w-100 fw-semibold mb-2">Request Demo</a>
+                        <a href="../features.html" class="btn btn-outline-primary w-100 fw-semibold">View Features</a>
+                    </div>
+                </div>
+
+                <div class="card shadow-sm">
+                    <div class="card-body p-4">
+                        <h2 class="h6 text-uppercase text-muted fw-bold mb-3">Related Guides</h2>
+                        <ul class="list-unstyled d-flex flex-column gap-2 mb-0 small">
+                            <li><a href="multi-floor-360-virtual-tour-builder.html" class="text-decoration-none">Multi-Floor 360° Virtual Tour Builder</a></li>
+                            <li><a href="google-street-view-studio-alternative.html" class="text-decoration-none">Google Street View Studio Alternative</a></li>
+                            <li><a href="gpx-route-viewer-with-street-view.html" class="text-decoration-none">GPX Route Viewer with 360° Street View</a></li>
+                            <li><a href="../faq.html" class="text-decoration-none">Frequently Asked Questions</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <section class="section section-no-border pt-5 pb-5 mt-0 mb-0" style="background: #f2f5f7;">
+        <div class="container">
+            <div class="col-md-11 mx-auto">
+                <h2 class="text-center fw-semibold mb-3">Edit, blur, brand, and publish 360° scenes in one browser tab</h2>
+                <p class="text-center text-secondary mb-4">
+                    Review all tools on <a href="../features.html">Features</a> or schedule a guided session.
+                </p>
+                <p class="text-center mb-0">
+                    <a href="../contact.html" class="btn btn-success px-4 py-2 fw-semibold">Request Demo</a>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <div class="bg-dark justify-content-center text-light" data-bs-theme="dark">
+        <hr class="border border-info border-1 opacity-100">
+        <div class="container">
+            <footer class="pt-5">
+                <div class="row gx-lg-5">
+                    <div class="col-10 col-lg-4 mb-5">
+                        <ul class="nav flex-column">
+                            <li class="nav-item mb-2"><a href="../index.html"><img src="../assets/img/tracepano.png" alt="Tracepano" class="img-fluid img-responsive w-75"></a></li>
+                            <li class="nav-item mb-2"><a href="../what-is-tracepano.html" class="nav-link p-0 text-body-secondary">Tracepano brings multi-floor 360° virtual tours, in-browser panorama editing, Google Street View publishing, and precision GPX route management into one lightweight browser workspace.</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-5 col-lg-auto ms-lg-auto mb-5 me-5">
+                        <h5 class="text-light">Browse</h5>
+                        <ul class="nav flex-column">
+                            <li class="nav-item mb-2"><a href="../index.html" class="nav-link p-0 text-body-secondary">Home</a></li>
+                            <li class="nav-item mb-2"><a href="../features.html" class="nav-link p-0 text-body-secondary">Features</a></li>
+                            <li class="nav-item mb-2"><a href="../what-is-tracepano.html" class="nav-link p-0 text-body-secondary">What is Tracepano?</a></li>
+                            <li class="nav-item mb-2"><a href="../faq.html" class="nav-link p-0 text-body-secondary">FAQ</a></li>
+                            <li class="nav-item mb-2"><a href="../use-cases.html" class="nav-link p-0 text-body-secondary">Use Cases</a></li>
+                            <li class="nav-item mb-2"><a href="../privacy.html" class="nav-link p-0 text-body-secondary">Privacy Policy</a></li>
+                            <li class="nav-item mb-2"><a href="../terms.html" class="nav-link p-0 text-body-secondary">Terms of Service</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-5 col-lg-auto mb-3 me-5">
+                        <h5 class="text-light">Articles</h5>
+                        <ul class="nav flex-column">
+                            <li class="nav-item mb-2"><a href="index.html" class="nav-link p-0 text-body-secondary">All Articles</a></li>
+                            <li class="nav-item mb-2"><a href="multi-floor-360-virtual-tour-builder.html" class="nav-link p-0 text-body-secondary">Multi-Floor 360° Virtual Tours</a></li>
+                            <li class="nav-item mb-2"><a href="in-browser-360-privacy-blur-nadir-patching.html" class="nav-link p-0 text-body-secondary">360° Privacy Blur &amp; Nadir Patcher</a></li>
+                            <li class="nav-item mb-2"><a href="google-street-view-studio-alternative.html" class="nav-link p-0 text-body-secondary">Street View Studio Alternative</a></li>
+                            <li class="nav-item mb-2"><a href="gpx-route-viewer-with-street-view.html" class="nav-link p-0 text-body-secondary">GPX Route Viewer &amp; Street View</a></li>
+                            <li class="nav-item mb-2"><a href="byok-google-maps-spatial-hosting.html" class="nav-link p-0 text-body-secondary">BYOK Google Maps Hosting</a></li>
+                            <li class="nav-item mb-2"><a href="field-mapping-gpx-organization.html" class="nav-link p-0 text-body-secondary">Field Mapping GPX Organization</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-6 col-lg-auto mb-3 me-5">
+                        <h5 class="text-light">Contact Us</h5>
+                        <ul class="nav"><li class="nav-item mb-2 d-block"><a href="../contact.html" class="nav-link p-0 text-body-secondary">Get in Touch</a></li></ul>
+                        <ul class="nav"><li class="nav-item mb-2 d-block"><span class="nav-link p-0 text-body-secondary">Pécs, Hungary</span></li></ul>
+                        <ul class="nav mt-3">
+                            <li class="nav-item"><a href="https://instagram.com/#" class="text-white" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+                            <li class="nav-item"><a href="https://youtube.com/#" class="text-white" aria-label="YouTube"><i class="fa-brands fa-youtube ms-3"></i></a></li>
+                            <li class="nav-item"><a href="https://mastodon.social/#" class="text-white" aria-label="Mastodon"><i class="fa-brands fa-mastodon ms-3"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="d-flex flex-column flex-sm-row justify-content-between pt-4 pb-2 border-top text-light">
+                    <p>© 2026 Tracepano. All rights reserved.</p>
+                    <ul class="list-unstyled d-flex"><li class="ms-3"><a href="https://tracepano.com" class="text-decoration-none text-light">tracepano.com</a></li></ul>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+    <script src="../assets/js/cookie-consent.js" defer></script>
+</body>
+
+</html>

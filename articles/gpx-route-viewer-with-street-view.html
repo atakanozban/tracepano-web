@@ -25,23 +25,23 @@
     })(window,document,'script','dataLayer','GTM-P4CNVDWJ');</script>
     <!-- End Google Tag Manager -->
     <title>GPX Route Viewer with 360° Street View &amp; Minimap | Tracepano</title>
-    <meta name="description" content="Explore how a GPX route viewer with street view pairs .gpx tracks, satellite map overlays, synced 360° panoramas, corner minimap orientation, and tracked mileage in one browser view.">
+    <meta name="description" content="Explore how Tracepano pairs .gpx tracks with 360° Street View, dark/road/satellite layers, PiP &amp; Split layouts, Time Offset, 2-point Anchor alignment, bearing-locked Snap to Road, and AI depth overlays.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://tracepano.com/articles/gpx-route-viewer-with-street-view.html">
 
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Tracepano">
     <meta property="og:title" content="GPX Route Viewer with 360° Street View &amp; Minimap | Tracepano">
-    <meta property="og:description" content="Pair .gpx tracks, satellite map overlays, synced 360° street-level panoramas, and corner minimap orientation tracking in one browser view.">
+    <meta property="og:description" content="GPX route viewer with 360° Street View, PiP &amp; Split layouts, Time Offset, 2-point Anchor alignment, Snap to Road, smooth splines, and AI depth overlays.">
     <meta property="og:url" content="https://tracepano.com/articles/gpx-route-viewer-with-street-view.html">
     <meta property="og:image" content="https://tracepano.com/assets/img/devices.png">
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="GPX Route Viewer with 360° Street View &amp; Minimap | Tracepano">
-    <meta name="twitter:description" content="Pair .gpx tracks, satellite map overlays, synced 360° street-level panoramas, and corner minimap orientation tracking in one browser view.">
+    <meta name="twitter:description" content="GPX route viewer with 360° Street View, PiP &amp; Split layouts, Time Offset, 2-point Anchor alignment, Snap to Road, smooth splines, and AI depth overlays.">
     <meta name="twitter:image" content="https://tracepano.com/assets/img/devices.png">
 
-    <link rel="icon" type="image/x-icon" href="/assets/img/favicon.ico">
+    <link rel="icon" type="image/x-icon" href="../assets/img/favicon.ico">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css">
@@ -73,7 +73,7 @@
           "headline": "GPX Route Viewer with 360-Degree Street View and Live Minimap",
           "description": "Technical overview of combining GPX route tracks with synced 360-degree street-level panoramas, corner minimap orientation tracking, satellite overlay, and total tracked mileage.",
           "datePublished": "2026-11-25",
-          "dateModified": "2026-11-25",
+          "dateModified": "2026-12-29",
           "author": { "@type": "Organization", "name": "Tracepano" },
           "publisher": { "@type": "Organization", "name": "Tracepano" },
           "mainEntityOfPage": "https://tracepano.com/articles/gpx-route-viewer-with-street-view.html"
@@ -148,31 +148,39 @@
 
                 <h2 class="h4 fw-bold mt-4 mb-3">Core Capabilities of a Synced GPX &amp; Street View Workspace</h2>
 
-                <h3 class="h5 fw-semibold mt-3 mb-2">Interactive Map &amp; Satellite Overlay</h3>
+                <h3 class="h5 fw-semibold mt-3 mb-2">Interactive Layers, PiP &amp; Split Layouts</h3>
                 <p>
-                    Tracepano renders your uploaded <code>.gpx</code> track over an interactive map with satellite
-                    overlay support. Operators can inspect how the captured route aligns with real-world roads,
-                    intersections, and physical terrain directly in the browser.
+                    Tracepano renders every uploaded <code>.gpx</code> track over Google Maps with switchable
+                    <strong>dark</strong>, <strong>road</strong>, and <strong>satellite</strong> layers. Visitors and
+                    reviewers can switch cleanly between <strong>Picture-in-Picture</strong> corner minimap and
+                    <strong>Split</strong> side-by-side map/360° views across desktop, tablet, and mobile screens.
                 </p>
 
-                <h3 class="h5 fw-semibold mt-3 mb-2">Full-Screen 360° Panoramas with Corner Minimap</h3>
+                <h3 class="h5 fw-semibold mt-3 mb-2">Tracepano Studio GPX Tools &amp; GPS Drift Cleanup</h3>
                 <p>
-                    Inside the viewer, full-screen 360° street-level panoramas stay synced with a live corner minimap.
-                    As you pan around or move along the route, the minimap updates your exact camera position and
-                    orientation so you never lose your bearings.
+                    Real-world field tracks often drift a few meters from the street centerline. Inside Tracepano Studio's
+                    floating GPX Tools panel you can refine raw data non-destructively while keeping original coordinates
+                    backed up:
+                </p>
+                <ul>
+                    <li class="mb-2"><strong>Time Offset:</strong> Shift all scene points smoothly forward or backward in 0.1s steps with live minimap and 3D preview.</li>
+                    <li class="mb-2"><strong>2-Point Anchor rubber-sheeting:</strong> Lock two known reference points and interpolate every point between them linearly.</li>
+                    <li class="mb-2"><strong>Bearing-locked Snap to Road:</strong> Align points to the road segment parallel to your travel direction without snapping tracks inside buildings.</li>
+                </ul>
+
+                <h3 class="h5 fw-semibold mt-3 mb-2">Smooth Spline Overlays &amp; AI Depth-Aware Positioning</h3>
+                <p>
+                    Toggle <strong>Smooth</strong> rendering to draw curved Catmull-Rom splines around tight corners
+                    without altering exported coordinates. Turn on <strong>Depth · AI</strong> so 3D street waypoints
+                    account for scene depth and street distance instead of appearing unnaturally bunched up at corners.
                 </p>
 
-                <h3 class="h5 fw-semibold mt-3 mb-2">Fast Route Switching &amp; Real-Time Search</h3>
+                <h3 class="h5 fw-semibold mt-3 mb-2">Blue Line Publishing &amp; Elevation Profiles</h3>
                 <p>
-                    Instead of reloading separate pages for each file, teams can switch between routes from the left
-                    panel and use real-time search to jump directly to a location by title or city. You can preview the
-                    workspace layout in our <a href="../features.html">Features overview</a>.
-                </p>
-
-                <h3 class="h5 fw-semibold mt-3 mb-2">Total Tracked Mileage Metrics</h3>
-                <p>
-                    Alongside visual inspection, Tracepano calculates total tracked mileage across your routes so field
-                    coordinators can verify coverage progress at a glance without exporting CSV summaries.
+                    Monitor elevation profiles and total tracked distance right in the workspace, filter out third-party
+                    imagery with copyright-verified card thumbnails, and publish continuous <strong>Blue Line</strong>
+                    photo sequences directly to Google Street View with cancelable progress tracking. See the full
+                    layout in our <a href="../features.html">Features overview</a>.
                 </p>
 
                 <h2 class="h4 fw-bold mt-4 mb-3">Accessible Across Desktop, Tablet, and Mobile Browsers</h2>
@@ -207,10 +215,10 @@
                     <div class="card-body p-4">
                         <h2 class="h6 text-uppercase text-muted fw-bold mb-3">Related Guides</h2>
                         <ul class="list-unstyled d-flex flex-column gap-2 mb-0 small">
+                            <li><a href="multi-floor-360-virtual-tour-builder.html" class="text-decoration-none">Multi-Floor 360° Virtual Tour Builder</a></li>
+                            <li><a href="in-browser-360-privacy-blur-nadir-patching.html" class="text-decoration-none">360° Privacy Blur &amp; Nadir Patcher</a></li>
                             <li><a href="google-street-view-studio-alternative.html" class="text-decoration-none">Google Street View Studio Alternative</a></li>
                             <li><a href="byok-google-maps-spatial-hosting.html" class="text-decoration-none">BYOK Google Maps Spatial Hosting</a></li>
-                            <li><a href="field-mapping-gpx-organization.html" class="text-decoration-none">Field Mapping GPX Organization</a></li>
-                            <li><a href="../faq.html" class="text-decoration-none">Frequently Asked Questions</a></li>
                         </ul>
                     </div>
                 </div>
@@ -240,7 +248,7 @@
                     <div class="col-10 col-lg-4 mb-5">
                         <ul class="nav flex-column">
                             <li class="nav-item mb-2"><a href="../index.html"><img src="../assets/img/tracepano.png" alt="Tracepano" class="img-fluid img-responsive w-75"></a></li>
-                            <li class="nav-item mb-2"><a href="../what-is-tracepano.html" class="nav-link p-0 text-body-secondary">Tracepano is a solution to organize field captures by location, inspect tracked mileage on the map, and keep your street-level archives structured without heavy tools.</a></li>
+                            <li class="nav-item mb-2"><a href="../what-is-tracepano.html" class="nav-link p-0 text-body-secondary">Tracepano brings multi-floor 360° virtual tours, in-browser panorama editing, Google Street View publishing, and precision GPX route management into one lightweight browser workspace.</a></li>
                         </ul>
                     </div>
                     <div class="col-5 col-lg-auto ms-lg-auto mb-5 me-5">
@@ -251,13 +259,16 @@
                             <li class="nav-item mb-2"><a href="../what-is-tracepano.html" class="nav-link p-0 text-body-secondary">What is Tracepano?</a></li>
                             <li class="nav-item mb-2"><a href="../faq.html" class="nav-link p-0 text-body-secondary">FAQ</a></li>
                             <li class="nav-item mb-2"><a href="../use-cases.html" class="nav-link p-0 text-body-secondary">Use Cases</a></li>
-                            <li class="nav-item mb-2"><a href="../privacy-policy.html" class="nav-link p-0 text-body-secondary">Privacy Policy</a></li>
+                            <li class="nav-item mb-2"><a href="../privacy.html" class="nav-link p-0 text-body-secondary">Privacy Policy</a></li>
+                            <li class="nav-item mb-2"><a href="../terms.html" class="nav-link p-0 text-body-secondary">Terms of Service</a></li>
                         </ul>
                     </div>
                     <div class="col-5 col-lg-auto mb-3 me-5">
                         <h5 class="text-light">Articles</h5>
                         <ul class="nav flex-column">
                             <li class="nav-item mb-2"><a href="index.html" class="nav-link p-0 text-body-secondary">All Articles</a></li>
+                            <li class="nav-item mb-2"><a href="multi-floor-360-virtual-tour-builder.html" class="nav-link p-0 text-body-secondary">Multi-Floor 360° Virtual Tours</a></li>
+                            <li class="nav-item mb-2"><a href="in-browser-360-privacy-blur-nadir-patching.html" class="nav-link p-0 text-body-secondary">360° Privacy Blur &amp; Nadir Patcher</a></li>
                             <li class="nav-item mb-2"><a href="google-street-view-studio-alternative.html" class="nav-link p-0 text-body-secondary">Street View Studio Alternative</a></li>
                             <li class="nav-item mb-2"><a href="gpx-route-viewer-with-street-view.html" class="nav-link p-0 text-body-secondary">GPX Route Viewer &amp; Street View</a></li>
                             <li class="nav-item mb-2"><a href="byok-google-maps-spatial-hosting.html" class="nav-link p-0 text-body-secondary">BYOK Google Maps Hosting</a></li>
@@ -277,7 +288,7 @@
                 </div>
                 <div class="d-flex flex-column flex-sm-row justify-content-between pt-4 pb-2 border-top text-light">
                     <p>© 2026 Tracepano. All rights reserved.</p>
-                    <ul class="list-unstyled d-flex"><li class="ms-3">Built by <a href="https://atakanozban.com" class="text-decoration-none text-light">Atakan Doğan Özban</a>.</li></ul>
+                    <ul class="list-unstyled d-flex"><li class="ms-3"><a href="https://tracepano.com" class="text-decoration-none text-light">tracepano.com</a></li></ul>
                 </div>
             </footer>
         </div>

@@ -6,9 +6,9 @@
     <!-- Google Consent Mode v2 Default -->
     <script>
         window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
+        function gtag() { dataLayer.push(arguments); }
         var _tpConsent = null;
-        try { _tpConsent = localStorage.getItem('tracepano_cookie_consent'); } catch (e) {}
+        try { _tpConsent = localStorage.getItem('tracepano_cookie_consent'); } catch (e) { }
         gtag('consent', 'default', {
             analytics_storage: _tpConsent === 'accepted' ? 'granted' : 'denied',
             ad_storage: 'denied',
@@ -26,27 +26,27 @@
                     'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
         })(window, document, 'script', 'dataLayer', 'GTM-P4CNVDWJ');</script>
     <!-- End Google Tag Manager -->
-    <title>Tracepano | Browser-Based GPX &amp; 360° Street View Management</title>
+    <title>Tracepano | 360° Virtual Tours, Google Street View &amp; GPX Studio</title>
     <meta name="description"
-        content="Organize GPX tracks and 360° street-level captures in one browser-based workspace powered by your own Google Maps API key (BYOK) with zero platform lock-in.">
+        content="Build multi-floor 360° virtual tours, edit panoramas in the browser with privacy blurs and nadir logos, align GPX tracks, and publish directly to Google Street View using your own API key (BYOK).">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://tracepano.com/">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Tracepano">
-    <meta property="og:title" content="Tracepano | Browser-Based GPX &amp; 360° Street View Management">
+    <meta property="og:title" content="Tracepano | 360° Virtual Tours, Google Street View &amp; GPX Studio">
     <meta property="og:description"
-        content="Organize GPX tracks and 360° street-level captures in one browser-based workspace powered by your own Google Maps API key (BYOK) with zero platform lock-in.">
+        content="Build multi-floor 360° virtual tours, edit panoramas with privacy blurs and nadir logos, align GPX tracks, and publish directly to Google Street View (BYOK).">
     <meta property="og:url" content="https://tracepano.com/">
     <meta property="og:image" content="https://tracepano.com/assets/img/devices.png">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Tracepano | Browser-Based GPX &amp; 360° Street View Management">
+    <meta name="twitter:title" content="Tracepano | 360° Virtual Tours, Google Street View &amp; GPX Studio">
     <meta name="twitter:description"
-        content="Organize GPX tracks and 360° street-level captures in one browser-based workspace powered by your own Google Maps API key (BYOK).">
+        content="Multi-floor 360° virtual tours, in-browser panorama editing, GPX alignment, and direct Google Street View publishing with your own Google Maps API key.">
     <meta name="twitter:image" content="https://tracepano.com/assets/img/devices.png">
 
-    <link rel="icon" type="image/x-icon" href="/assets/img/favicon.ico">
+    <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css">
@@ -79,7 +79,7 @@
     <nav class="navbar navbar-expand-lg bg-dark py-4" data-bs-theme="dark">
         <div class="container">
             <a href="index.html">
-                <img src="/assets/img/tracepano.png" alt="Tracepano" class="navbar-logo ms-lg-0">
+                <img src="./assets/img/tracepano.png" alt="Tracepano" class="navbar-logo ms-lg-0">
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
                 aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
@@ -126,10 +126,9 @@
                     <div class="container">
                         <div class="row align-items-center g-4 justify-content-center" style="min-height: 400px;">
                             <div class="p-5 col-lg-5">
-                                <h2>Tracepano Street View & GPX Management System</h2>
-                                <p>Built for mapping teams and businesses—upload GPX tracks, connect your own Google
-                                    Maps API key, and visualize street-level routes in one clean workspace.</p>
-                                <a href="features.html">
+                                <h2>Tracepano Street View &amp; 360° Virtual Tour Studio</h2>
+                                <p>Build interactive multi-floor virtual tours, publish Google Street View Blue Lines, and manage GPX routes in one fast browser workspace.</p>
+                                <a href="features.html" class="text-decoration-none">
                                     <button type="button" class="btn btn-light rounded-5 text-primary">All
                                         Features</button>
                                 </a>
@@ -149,10 +148,9 @@
                     <div class="container">
                         <div class="row align-items-center justify-content-center g-4" style="min-height: 400px;">
                             <div class="p-5 col-lg-5">
-                                <h1>Interactive GPX Route & Coverage Tracking</h1>
-                                <p>Organize field captures by location, inspect tracked mileage on the map, and keep
-                                    your street-level archives structured without heavy tools.</p>
-                                <a href="use-cases.html">
+                                <h1>Publish Directly to Google Street View &amp; Your Portfolio</h1>
+                                <p>Assign Google Places and floor levels, revise only changed scenes or replace full tours cleanly, and auto-publish to your portfolio once live on Google Maps.</p>
+                                <a href="use-cases.html" class="text-decoration-none">
                                     <button type="button" class="btn btn-success rounded-5">Explore Use Cases</button>
                                 </a>
                                 <a href="contact.html">
@@ -172,9 +170,8 @@
                     <div class="container">
                         <div class="row align-items-center justify-content-center g-4" style="min-height: 400px;">
                             <div class="p-5 col-lg-5">
-                                <h1>Your Own Google Maps Key, Full Data Control</h1>
-                                <p>Plug in your Google Maps API key, manage your own spatial files, and review routes
-                                    from any browser with fast, reliable performance.</p>
+                                <h1>In-Browser Privacy Blur, Nadir Patcher &amp; GPX Alignment</h1>
+                                <p>Paint brush-style privacy blurs, stamp custom nadir logos, auto-level horizons, fix drift with Time Offset, 2-point anchor rubber-sheeting, bearing-locked Snap to Road, and AI depth overlays with your own Google Maps API key.</p>
                                 <a href="features.html">
                                     <button type="button" class="btn btn-success rounded-5">See How It Works</button>
                                 </a>
@@ -197,28 +194,28 @@
             </button>
         </div>
     </section>
-    <h2 class="text-center mb-5 mt-5 pb-4 text-secondary-emphasis fw-semibold">TRACEPANO GPX MANAGEMENT SYSTEM</h2>
+    <h2 class="text-center mb-5 mt-5 pb-4 text-secondary-emphasis fw-semibold">TRACEPANO STREET VIEW AND VIRTUAL TOUR MANAGEMENT SYSTEM</h2>
     <div class="container text-center gap-lg-5">
-        <div class="row">
-            <div class="col-lg-3"> <i class="fa-solid fa-map-pin fa-3x mb-3"></i>
-                <rect width="100%" height="100%" fill="var(--bs-secondary-color)"></rect>
-                </svg>
-                <p>Renders GPX routes and 360° street views directly via your own Google Maps API key.</p>
+        <div class="row justify-content-center g-4">
+            <div class="col-lg-3 col-sm-6">
+                <i class="fa-solid fa-map-pin fa-3x mb-3"></i>
+                <h5 class="fw-semibold">BYOK Google Maps &amp; Street View Sync</h5>
+                <p>Publish directly to Google Street View with Place &amp; floor levels, smart single-scene revisions, and full control over your own API key.</p>
             </div>
-            <div class="col-lg-3"> <i class="fa-solid fa-route fa-3x mb-4"></i>
-                <rect width="100%" height="100%" fill="var(--bs-secondary-color)"></rect>
-                </svg>
-                <p>Tracks total route distance and keeps every location capture organized in one panel.</p>
+            <div class="col-lg-3 col-sm-6">
+                <i class="fa-solid fa-sliders fa-3x mb-3"></i>
+                <h5 class="fw-semibold">In-Browser 360° Studio</h5>
+                <p>Paint brush-style privacy blurs, stamp custom nadir logos, auto-level horizons, and grade colors—baked cleanly into every published panorama.</p>
             </div>
-            <div class="col-lg-3"> <i class="fa-solid fa-cloud fa-3x mb-4"></i>
-                <rect width="100%" height="100%" fill="var(--bs-secondary-color)"></rect>
-                </svg>
-                <p>Eliminates manual file clutter with fast, browser-based spatial archive management.</p>
+            <div class="col-lg-3 col-sm-6">
+                <i class="fa-solid fa-cloud fa-3x mb-3"></i>
+                <h5 class="fw-semibold">Multi-Floor Virtual Tours &amp; Portfolio</h5>
+                <p>Build linked 360° tours with arrival directions, info hotspots, floorplan minimaps, background music, and copyright-verified thumbnails.</p>
             </div>
-            <div class="col-lg-3"> <i class="fa-solid fa-shield-halved fa-3x mb-4"></i>
-                <rect width="100%" height="100%" fill="var(--bs-secondary-color)"></rect>
-                </svg>
-                <p>Keeps full control over your API usage and spatial data with zero platform lock-in.</p>
+            <div class="col-lg-3 col-sm-6">
+                <i class="fa-solid fa-compass fa-3x mb-3"></i>
+                <h5 class="fw-semibold">Precision GPX Alignment</h5>
+                <p>Fix GPS drift with Time Offset, 2-point anchor rubber-sheeting, bearing-locked Snap to Road, smooth splines, and AI depth-aware overlays.</p>
             </div>
         </div>
     </div>
@@ -242,9 +239,7 @@
                                     <img src="assets/img/tracepano.png" href="#" class="img-fluid img-responsive w-75">
                                 </a>
                             </li>
-                            <li class="nav-item mb-2"><a class="nav-link p-0 text-body-secondary">Tracepano is
-                                    a solution to organize field captures by location, inspect tracked mileage on the
-                                    map, and keep your street-level archives structured without heavy tools.</a></li>
+                            <li class="nav-item mb-2"><a class="nav-link p-0 text-body-secondary">Tracepano brings multi-floor 360° virtual tours, in-browser panorama editing, Google Street View publishing, and precision GPX route management into one lightweight browser workspace.</a></li>
                         </ul>
                     </div>
                     <div class="col-5 col-lg-auto ms-lg-auto mb-5 me-5">
@@ -263,23 +258,20 @@
                             <li class="nav-item mb-2"><a href="use-cases.html"
                                     class="nav-link p-0 text-body-secondary">Use Cases</a></li>
                             </li>
-                            <li class="nav-item mb-2"><a href="privacy-policy.html"
-                                    class="nav-link p-0 text-body-secondary">Privacy Policy</a></li>
+                            <li class="nav-item mb-2"><a href="privacy.html" class="nav-link p-0 text-body-secondary">Privacy Policy</a></li>
+                            <li class="nav-item mb-2"><a href="terms.html" class="nav-link p-0 text-body-secondary">Terms of Service</a></li>
                         </ul>
                     </div>
                     <div class="col-5 col-lg-auto mb-3 me-5">
                         <h5 class="text-light">Articles</h5>
                         <ul class="nav flex-column">
-                            <li class="nav-item mb-2"><a href="articles/index.html"
-                                    class="nav-link p-0 text-body-secondary">All Articles</a></li>
-                            <li class="nav-item mb-2"><a href="articles/google-street-view-studio-alternative.html"
-                                    class="nav-link p-0 text-body-secondary">Street View Studio Alternative</a></li>
-                            <li class="nav-item mb-2"><a href="articles/gpx-route-viewer-with-street-view.html"
-                                    class="nav-link p-0 text-body-secondary">GPX Route Viewer &amp; Street View</a></li>
-                            <li class="nav-item mb-2"><a href="articles/byok-google-maps-spatial-hosting.html"
-                                    class="nav-link p-0 text-body-secondary">BYOK Google Maps Hosting</a></li>
-                            <li class="nav-item mb-2"><a href="articles/field-mapping-gpx-organization.html"
-                                    class="nav-link p-0 text-body-secondary">Field Mapping GPX Organization</a></li>
+                            <li class="nav-item mb-2"><a href="articles/index.html" class="nav-link p-0 text-body-secondary">All Articles</a></li>
+                            <li class="nav-item mb-2"><a href="articles/multi-floor-360-virtual-tour-builder.html" class="nav-link p-0 text-body-secondary">Multi-Floor 360° Virtual Tours</a></li>
+                            <li class="nav-item mb-2"><a href="articles/in-browser-360-privacy-blur-nadir-patching.html" class="nav-link p-0 text-body-secondary">360° Privacy Blur &amp; Nadir Patcher</a></li>
+                            <li class="nav-item mb-2"><a href="articles/google-street-view-studio-alternative.html" class="nav-link p-0 text-body-secondary">Street View Studio Alternative</a></li>
+                            <li class="nav-item mb-2"><a href="articles/gpx-route-viewer-with-street-view.html" class="nav-link p-0 text-body-secondary">GPX Route Viewer &amp; Street View</a></li>
+                            <li class="nav-item mb-2"><a href="articles/byok-google-maps-spatial-hosting.html" class="nav-link p-0 text-body-secondary">BYOK Google Maps Hosting</a></li>
+                            <li class="nav-item mb-2"><a href="articles/field-mapping-gpx-organization.html" class="nav-link p-0 text-body-secondary">Field Mapping GPX Organization</a></li>
                         </ul>
                     </div>
                     <div class="col-6 col-lg-auto mb-3 me-5">
@@ -295,17 +287,17 @@
                         </li>
                         <ul class="nav mt-3">
                             <li class="nav-item">
-                                <a href="https://instagram.com/#" class="text-white">
-                                    <i class="fa-brands fa-instagram"></i>
+                                <a href="https://www.linkedin.com/company/tracepano/" class="text-white">
+                                    <i class="fa-brands fa-linkedin"></i>
                                 </a>
                             </li>
-                            <li class="nav-item">
+                            <!-- <li class="nav-item">
                                 <a href="https://youtube.com/#" class="text-white">
                                     <i class="fa-brands fa-youtube ms-3"></i>
                                 </a>
-                            </li>
+                            </li> -->
                             <li class="nav-item">
-                                <a href="https://mastodon.social/#" class="text-white">
+                                <a rel="me" href="https://mastodon.social/@tracepano" class="text-white">
                                     <i class="fa-brands fa-mastodon ms-3"></i>
                                 </a>
                             </li>
@@ -318,9 +310,7 @@
                         </p>
                         <ul class="list-unstyled d-flex">
                             <li class="ms-3">
-                                Built by
-                                <a href="https://atakanozban.com" class="text-decoration-none text-light">Atakan Doğan
-                                    Özban</a>.
+                                <a href="https://tracepano.com" class="text-decoration-none text-light">tracepano.com</a>
                             </li>
                         </ul>
                     </div>

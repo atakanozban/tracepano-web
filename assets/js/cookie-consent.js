@@ -21,8 +21,8 @@
 
     function getPrivacyPolicyHref() {
         return window.location.pathname.indexOf('/articles/') !== -1
-            ? '../privacy-policy.html'
-            : 'privacy-policy.html';
+            ? '../privacy.html'
+            : 'privacy.html';
     }
 
     function removeBanner() {

@@ -23,24 +23,24 @@
     'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
     })(window,document,'script','dataLayer','GTM-P4CNVDWJ');</script>
     <!-- End Google Tag Manager -->
-    <title>FAQ | BYOK Google Maps, GPX Workflows &amp; Demos | Tracepano</title>
-    <meta name="description" content="Answers to frequent questions about Tracepano's BYOK Google Maps API key model, .gpx track uploads, browser-based route review, and guided product demos.">
+    <title>FAQ | Virtual Tours, Street View Publishing, GPX &amp; BYOK | Tracepano</title>
+    <meta name="description" content="Answers to frequent questions about Tracepano virtual tours, Tracepano Studio privacy blur &amp; nadir patching, Google Street View publishing, GPX tools, and BYOK Google Maps.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://tracepano.com/faq.html">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Tracepano">
-    <meta property="og:title" content="FAQ | BYOK Google Maps, GPX Workflows &amp; Demos | Tracepano">
-    <meta property="og:description" content="Answers about Tracepano's BYOK Google Maps API key model, .gpx workflows, browser access, and guided demos.">
+    <meta property="og:title" content="FAQ | Virtual Tours, Street View Publishing, GPX &amp; BYOK | Tracepano">
+    <meta property="og:description" content="Answers about Tracepano virtual tours, privacy blur, nadir logos, Google Street View publishing, single-scene revisions, GPX tools, and BYOK Google Maps.">
     <meta property="og:url" content="https://tracepano.com/faq.html">
     <meta property="og:image" content="https://tracepano.com/assets/img/devices.png">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="FAQ | BYOK Google Maps, GPX Workflows &amp; Demos | Tracepano">
-    <meta name="twitter:description" content="Answers about Tracepano's BYOK Google Maps API key model, .gpx workflows, browser access, and guided demos.">
+    <meta name="twitter:title" content="FAQ | Virtual Tours, Street View Publishing, GPX &amp; BYOK | Tracepano">
+    <meta name="twitter:description" content="Answers about Tracepano virtual tours, privacy blur, nadir logos, Google Street View publishing, single-scene revisions, GPX tools, and BYOK Google Maps.">
     <meta name="twitter:image" content="https://tracepano.com/assets/img/devices.png">
 
-    <!-- <link rel="icon" type="image/x-icon" href="/assets/img/favicon.ico"> -->
+    <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css">
@@ -72,7 +72,7 @@
     <nav class="navbar navbar-expand-lg bg-dark py-4" data-bs-theme="dark">
         <div class="container">
             <a href="index.html">
-                <img src="/assets/img/tracepano.png" alt="Tracepano" class="navbar-logo ms-lg-0">
+                <img src="assets/img/tracepano.png" alt="Tracepano" class="navbar-logo ms-lg-0">
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
                 aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
@@ -112,88 +112,134 @@
     <h3 class="text-center mt-4 fw-semibold">Frequently Asked Questions (FAQ)</h3>
 
     <div class="container mt-4 mb-5">
-        <div class="accordion" id="accordionPanelsStayOpenExample">
+        <div class="accordion" id="faqAccordion">
             <div class="accordion-item">
                 <h2 class="accordion-header">
                     <button class="accordion-button" type="button" data-bs-toggle="collapse"
-                        data-bs-target="#panelsStayOpen-collapseOne" aria-expanded="true"
-                        aria-controls="panelsStayOpen-collapseOne">
+                        data-bs-target="#faqCollapse1" aria-expanded="true" aria-controls="faqCollapse1">
                         What is Tracepano?
                     </button>
                 </h2>
-                <div id="panelsStayOpen-collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionPanelsStayOpenExample">
+                <div id="faqCollapse1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
                     <div class="accordion-body">
-                        Tracepano is a web-based spatial management workspace for organizing GPX tracks and 360° street-level captures, viewing tracked distances, and managing location archives from a single panel. You can find more information <a href="what-is-tracepano.html">here</a>.
+                        Tracepano is a lightweight browser-based platform for building multi-floor 360° virtual tours, editing panoramas in Tracepano Studio, aligning GPX tracks, and publishing directly to Google Street View from a single panel. You can learn more <a href="what-is-tracepano.html">here</a>.
                     </div>
                 </div>
             </div>
             <div class="accordion-item">
                 <h2 class="accordion-header">
                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                        data-bs-target="#panelsStayOpen-collapseTwo" aria-expanded="false"
-                        aria-controls="panelsStayOpen-collapseTwo">
+                        data-bs-target="#faqCollapse2" aria-expanded="false" aria-controls="faqCollapse2">
                         Do I need to bring my own Google Maps API key?
                     </button>
                 </h2>
-                <div id="panelsStayOpen-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionPanelsStayOpenExample">
+                <div id="faqCollapse2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
                     <div class="accordion-body">
-                        Yes. Tracepano is designed around a bring-your-own-key (BYOK) model so your maps and street-level views run directly under your own Google Maps API quota and billing account without platform markups.
+                        Yes. Tracepano uses a bring-your-own-key (BYOK) model so maps and Street View run directly under your own Google Maps API quota and billing account with zero platform markups. Direct publishing connects via Google OAuth to the Street View Publish API.
                     </div>
                 </div>
             </div>
             <div class="accordion-item">
                 <h2 class="accordion-header">
                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                        data-bs-target="#panelsStayOpen-collapseThree" aria-expanded="false"
-                        aria-controls="panelsStayOpen-collapseThree">
-                        What file formats and workflows are supported?
+                        data-bs-target="#faqCollapse3" aria-expanded="false" aria-controls="faqCollapse3">
+                        Can I build multi-floor 360° virtual tours and upload floorplans?
                     </button>
                 </h2>
-                <div id="panelsStayOpen-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionPanelsStayOpenExample">
+                <div id="faqCollapse3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
                     <div class="accordion-body">
-                        You can upload and organize GPX route files alongside location and capture records, inspect tracked paths and total distance on the map, and toggle route visibility while keeping your archive structured.
+                        Yes. You can organize scenes across multiple floors (mapped to Google <code>pose.level</code> values when publishing), upload custom floorplan (kroki) minimaps, link scenes with custom arrival look directions, add info hotspots, group scenes by category, attach background music, and present in Picture-in-Picture or Split layouts.
                     </div>
                 </div>
             </div>
             <div class="accordion-item">
                 <h2 class="accordion-header">
                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                        data-bs-target="#panelsStayOpen-collapseFour" aria-expanded="false"
-                        aria-controls="panelsStayOpen-collapseFour">
-                        Do I need to install heavy GIS software on my computer?
+                        data-bs-target="#faqCollapse4" aria-expanded="false" aria-controls="faqCollapse4">
+                        Can Tracepano publish directly to Google Street View?
                     </button>
                 </h2>
-                <div id="panelsStayOpen-collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionPanelsStayOpenExample">
+                <div id="faqCollapse4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
                     <div class="accordion-body">
-                        No. You manage and review routes directly in a modern browser across desktop, tablet, and mobile screens without setting up heavy local GIS suites for every team member.
+                        Yes. Publish linked 360° business tours with Google Place assignment and multi-floor levels, or upload continuous Blue Line photo sequences for streets and trails. Background publishing supports cancel controls and can automatically add your tour or trace to your public Tracepano portfolio once Google Maps confirms it is live.
                     </div>
                 </div>
             </div>
             <div class="accordion-item">
                 <h2 class="accordion-header">
                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                        data-bs-target="#panelsStayOpen-collapseFive" aria-expanded="false"
-                        aria-controls="panelsStayOpen-collapseFive">
-                        How do I get started or test the platform?
+                        data-bs-target="#faqCollapse5" aria-expanded="false" aria-controls="faqCollapse5">
+                        If I edit just one scene, do I have to re-upload the entire tour?
                     </button>
                 </h2>
-                <div id="panelsStayOpen-collapseFive" class="accordion-collapse collapse" data-bs-parent="#accordionPanelsStayOpenExample">
+                <div id="faqCollapse5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
                     <div class="accordion-body">
-                        Instead of an open public sandbox, we run guided walkthroughs tailored to your mapping workflow. Click Request Demo or reach out via info@tracepano.com to see how it fits your setup.
+                        No. Tracepano tracks per-scene state automatically. When syncing, you can choose <strong>Only changed scenes (Auto-detect)</strong> to revise only modified scenes and affected links—or patch metadata and headings with zero image re-upload—or choose <strong>Re-upload &amp; replace all scenes</strong> to cleanly delete old/duplicate tour photos and upload everything fresh.
                     </div>
                 </div>
             </div>
             <div class="accordion-item">
                 <h2 class="accordion-header">
                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                        data-bs-target="#panelsStayOpen-collapseSix" aria-expanded="false"
-                        aria-controls="panelsStayOpen-collapseSix">
-                        Will more GPX and metadata tools be added over time?
+                        data-bs-target="#faqCollapse6" aria-expanded="false" aria-controls="faqCollapse6">
+                        How do Privacy Blur, Nadir Logo Patching, and Horizon Leveling work?
                     </button>
                 </h2>
-                <div id="panelsStayOpen-collapseSix" class="accordion-collapse collapse" data-bs-parent="#accordionPanelsStayOpenExample">
+                <div id="faqCollapse6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
                     <div class="accordion-body">
-                        Yes. As our backend capabilities expand, additional route-processing and spatial workflow features are rolled out on top of the core workspace. If your team needs a specific custom feature or workflow integration, you can also request custom development—which is scoped and billed separately based on your requirements.
+                        In Tracepano Studio you can paint brush-style privacy blurs over faces or license plates, place custom nadir or spherical logos, auto-level tilted horizons, and tune color and tone with live WebGL preview. Edits are baked cleanly into rendered panoramas and synced to both your Tracepano portfolio and Google Street View.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#faqCollapse7" aria-expanded="false" aria-controls="faqCollapse7">
+                        How does Tracepano handle GPS drift or jagged GPX tracks?
+                    </button>
+                </h2>
+                <div id="faqCollapse7" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Tracepano Studio includes browser-based GPX Tools: <strong>Time Offset</strong> shifting, <strong>2-point Anchor</strong> rubber-sheeting, <strong>bearing-locked Snap to Road</strong>, smooth spline visualization, and AI depth-aware 3D street positioning—while keeping your raw GPX coordinates backed up safely.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#faqCollapse8" aria-expanded="false" aria-controls="faqCollapse8">
+                        How does Tracepano prevent someone else's Street View photos from appearing in my portfolio?
+                    </button>
+                </h2>
+                <div id="faqCollapse8" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Tracepano includes copyright-verified thumbnail and imagery checks that match your Tracepano branding, configured site name, or connected Google account so third-party imagery is filtered out automatically. You can also upload custom card thumbnails directly from project settings.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#faqCollapse9" aria-expanded="false" aria-controls="faqCollapse9">
+                        Do I need to install heavy GIS or virtual tour desktop software?
+                    </button>
+                </h2>
+                <div id="faqCollapse9" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        No. Everything runs in any modern web browser across desktop, tablet, and mobile screens with automatic SQLite-backed saving—no heavy local GIS or tour-authoring suites required.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#faqCollapse10" aria-expanded="false" aria-controls="faqCollapse10">
+                        How do I get started or request custom workflow features?
+                    </button>
+                </h2>
+                <div id="faqCollapse10" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Instead of an open public sandbox, we run guided walkthroughs tailored to your workflow. Click <a href="contact.html">Request Demo</a> or reach out via <a href="mailto:info@tracepano.com">info@tracepano.com</a>. If your team needs a custom integration or workflow feature, custom development is available and scoped separately.
                     </div>
                 </div>
             </div>
@@ -203,12 +249,12 @@
     <section class="section section-no-border pt-5 pb-5 mt-0 mb-0" style="background: #f2f5f7;">
         <div class="container">
             <div class="col-md-11 mx-auto">
-                <h2 class="text-center fw-semibold mb-3">Ready to streamline your street-level and GPX archive?</h2>
+                <h2 class="text-center fw-semibold mb-3">Ready to streamline your 360° and GPX workflow?</h2>
                 <p class="text-center text-secondary mb-4">
-                    Review the <a href="../features.html">Tracepano feature set</a> or book a live desktop walkthrough.
+                    Review the <a href="features.html">Tracepano feature set</a> or book a live desktop walkthrough.
                 </p>
                 <p class="text-center mb-0">
-                    <a href="../contact.html" class="btn btn-success px-4 py-2 fw-semibold">Request Demo</a>
+                    <a href="contact.html" class="btn btn-success px-4 py-2 fw-semibold">Request Demo</a>
                 </p>
             </div>
         </div>
@@ -227,9 +273,7 @@
                                     <img src="assets/img/tracepano.png" class="img-fluid img-responsive w-75">
                                 </a>
                             </li>
-                            <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Tracepano is
-                                    a solution to organize field captures by location, inspect tracked mileage on the
-                                    map, and keep your street-level archives structured without heavy tools.</a></li>
+                            <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Tracepano brings multi-floor 360° virtual tours, in-browser panorama editing, Google Street View publishing, and precision GPX route management into one lightweight browser workspace.</a></li>
                         </ul>
                     </div>
                     <div class="col-5 col-lg-auto ms-lg-auto mb-5 me-5">
@@ -248,14 +292,16 @@
                             <li class="nav-item mb-2"><a href="use-cases.html"
                                     class="nav-link p-0 text-body-secondary">Use Cases</a></li>
                             </li>
-                            <li class="nav-item mb-2"><a href="privacy-policy.html"
-                                    class="nav-link p-0 text-body-secondary">Privacy Policy</a></li>
+                            <li class="nav-item mb-2"><a href="privacy.html" class="nav-link p-0 text-body-secondary">Privacy Policy</a></li>
+                            <li class="nav-item mb-2"><a href="terms.html" class="nav-link p-0 text-body-secondary">Terms of Service</a></li>
                         </ul>
                     </div>
                     <div class="col-5 col-lg-auto mb-3 me-5">
                         <h5 class="text-light">Articles</h5>
                         <ul class="nav flex-column">
                             <li class="nav-item mb-2"><a href="articles/index.html" class="nav-link p-0 text-body-secondary">All Articles</a></li>
+                            <li class="nav-item mb-2"><a href="articles/multi-floor-360-virtual-tour-builder.html" class="nav-link p-0 text-body-secondary">Multi-Floor 360° Virtual Tours</a></li>
+                            <li class="nav-item mb-2"><a href="articles/in-browser-360-privacy-blur-nadir-patching.html" class="nav-link p-0 text-body-secondary">360° Privacy Blur &amp; Nadir Patcher</a></li>
                             <li class="nav-item mb-2"><a href="articles/google-street-view-studio-alternative.html" class="nav-link p-0 text-body-secondary">Street View Studio Alternative</a></li>
                             <li class="nav-item mb-2"><a href="articles/gpx-route-viewer-with-street-view.html" class="nav-link p-0 text-body-secondary">GPX Route Viewer &amp; Street View</a></li>
                             <li class="nav-item mb-2"><a href="articles/byok-google-maps-spatial-hosting.html" class="nav-link p-0 text-body-secondary">BYOK Google Maps Hosting</a></li>
@@ -298,9 +344,7 @@
                         </p>
                         <ul class="list-unstyled d-flex">
                             <li class="ms-3">
-                                Built by
-                                <a href="https://atakanozban.com" class="text-decoration-none text-light">Atakan Doğan
-                                    Özban</a>.
+                                <a href="https://tracepano.com" class="text-decoration-none text-light">tracepano.com</a>
                             </li>
                         </ul>
                     </div>
