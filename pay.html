@@ -227,8 +227,20 @@
 
     <script>
         (function () {
+            var PLANS = {
+                pilot: { priceId: 'pri_01mb999rkedc8w8dv3yscntnzg', label: 'Tracepano 7-Day Pilot (€49 + tax)' },
+                pro:   { priceId: 'pri_01mb999ry4kx10pabx098jwjqw', label: 'Tracepano Pro (€179/month + tax)' }
+            };
+
             var params = new URLSearchParams(window.location.search);
-            var ptxn = params.get('_ptxn') || '';
+            var ptxn = (params.get('_ptxn') || '').trim();
+            var planKey = (params.get('plan') || '').trim().toLowerCase();
+            var plan = Object.prototype.hasOwnProperty.call(PLANS, planKey) ? PLANS[planKey] : null;
+            var rawDiscount = (params.get('discount') || '').trim().toUpperCase();
+            var discount = /^[A-Z0-9]{1,32}$/.test(rawDiscount) ? rawDiscount : '';
+            var rawEmail = (params.get('email') || '').trim();
+            var email = (rawEmail && rawEmail.indexOf('@') !== -1 && rawEmail.length <= 160) ? rawEmail : '';
+
             var activeCard = document.getElementById('payActiveCard');
             var defaultCard = document.getElementById('payDefaultCard');
             var spinnerWrap = document.getElementById('paySpinnerWrap');
@@ -247,6 +259,22 @@
                 }
                 if (reopenBtn) reopenBtn.style.display = 'none';
                 if (helpBtn) helpBtn.style.display = 'inline-block';
+            }
+
+            function openCheckout() {
+                if (!window.Paddle || !window.Paddle.Checkout) return;
+                if (ptxn) {
+                    window.Paddle.Checkout.open({ transactionId: ptxn });
+                    return;
+                }
+                if (plan) {
+                    var opts = {
+                        items: [{ priceId: plan.priceId, quantity: 1 }]
+                    };
+                    if (discount) opts.discountCode = discount;
+                    if (email) opts.customer = { email: email };
+                    window.Paddle.Checkout.open(opts);
+                }
             }
 
             if (typeof window.Paddle !== 'undefined') {
@@ -279,15 +307,13 @@
                 });
             }
 
-            if (ptxn) {
+            if (ptxn || plan) {
                 if (defaultCard) defaultCard.style.display = 'none';
                 if (activeCard) activeCard.style.display = 'block';
-                if (reopenBtn) {
-                    reopenBtn.addEventListener('click', function () {
-                        if (window.Paddle && window.Paddle.Checkout) {
-                            window.Paddle.Checkout.open({ transactionId: ptxn });
-                        }
-                    });
+                if (reopenBtn) reopenBtn.addEventListener('click', openCheckout);
+                if (!ptxn && plan) {
+                    if (payTitle) payTitle.textContent = 'Opening ' + plan.label + '…';
+                    openCheckout();
                 }
             }
         })();
