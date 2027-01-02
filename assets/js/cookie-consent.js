@@ -100,7 +100,16 @@
         renderBanner();
     };
 
+    function updateCopyrightYear() {
+        var year = String(new Date().getFullYear());
+        var nodes = document.querySelectorAll('.js-year');
+        for (var i = 0; i < nodes.length; i++) {
+            nodes[i].textContent = year;
+        }
+    }
+
     function init() {
+        updateCopyrightYear();
         var stored = getStoredConsent();
         if (stored === 'rejected') {
             if (Array.isArray(window._paq)) {
