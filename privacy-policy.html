@@ -119,18 +119,20 @@
             <div class="col-lg-9">
                 <p class="text-uppercase text-muted fw-semibold small mb-1">Legal &amp; Data Protection</p>
                 <h1 class="fw-bold text-dark mb-2">Privacy Policy — Tracepano</h1>
-                <p class="text-secondary small mb-4">Last updated: December 29, 2026</p>
+                <p class="text-secondary small mb-4">Last updated: January 2, 2027</p>
 
                 <h2 class="h4 fw-bold mt-4 mb-2">1. Overview</h2>
                 <p>
-                    Tracepano ("we", "our", or "us") provides B2B 360° virtual tour portfolio software, in-browser
-                    editing tools (Tracepano Studio), GPX route management, and Google Street View publishing
-                    integrations. We respect your privacy and collect only the data necessary to operate the service.
+                    Tracepano, operated by <strong>Atakan Doğan Özban</strong> ("we", "our", or "us"), provides B2B
+                    360° virtual tour portfolio software, in-browser editing tools (Tracepano Studio), GPX route
+                    management, and Google Street View publishing integrations. We respect your privacy and collect
+                    only the data necessary to operate the service.
                 </p>
 
                 <h2 class="h4 fw-bold mt-4 mb-2">2. Information We Collect &amp; Process</h2>
                 <ul>
-                    <li class="mb-2"><strong>Account &amp; Authentication:</strong> Your name, email address, and profile identifier when you sign in via Google OAuth or email.</li>
+                    <li class="mb-2"><strong>Account &amp; Authentication:</strong> Your username, email address, display name, and profile identifier when you sign in using a password, optional Magic Link (delivered via your configured SMTP server), or Google OAuth. Optional app-based Two-Factor Authentication (TOTP) stores an encrypted authenticator secret and single-use SHA-256 hashed backup recovery codes.</li>
+                    <li class="mb-2"><strong>Billing &amp; Payment Processing (Paddle):</strong> Our order process, invoicing, tax handling, and payment collection are conducted by <strong>Paddle.com</strong> as our Merchant of Record. Tracepano does not collect or store payment card numbers. Billing and payment data submitted at checkout are processed by Paddle under the <a href="https://www.paddle.com/legal/privacy" target="_blank" rel="noopener noreferrer">Paddle Privacy Policy</a>.</li>
                     <li class="mb-2"><strong>Google Street View &amp; Places Data:</strong> When you connect your Google account, Tracepano accesses the Google Street View Publish API (and Google Places API for business assignment) strictly to upload, retrieve, position, assign Places and floor levels (<code>pose.level</code>), link, revise, and—when you explicitly choose to replace or remove scenes—delete 360° panoramas, Blue Line photo sequences, and route metadata on your behalf.</li>
                     <li class="mb-2"><strong>Tour Assets, Edits &amp; Auto-Saved Drafts:</strong> Uploaded 360° panoramas, floorplan (kroki) images, custom nadir logos, info hotspots, optional background music files, GPX tracks, and non-destructive studio edits (privacy blur strokes, horizon/color adjustments, and per-scene sync state) stored in your instance's SQLite database for auto-saving and rendering.</li>
                     <li class="mb-2"><strong>Branding &amp; Configuration:</strong> Custom logos, site titles, display preferences, and your Bring-Your-Own-Key (BYOK) Google Maps API key used to configure your portfolio.</li>
@@ -147,10 +149,15 @@
 
                 <h2 class="h4 fw-bold mt-4 mb-2">4. Data Storage, Security &amp; Access Revocation</h2>
                 <p>
-                    OAuth tokens, API secrets, and customer instances are stored securely on isolated server
-                    infrastructure protected by internal API access controls. You may revoke Tracepano's access to your
-                    Google account at any time via the Settings panel or your Google Account security settings, and you
-                    may delete stored tours, traces, or uploaded media from the Admin panel.
+                    Customer instances run on isolated server infrastructure protected by strict internal API access
+                    controls, HttpOnly session cookies, and optional TOTP two-factor authentication. Sensitive secrets
+                    stored in SQLite—including Google OAuth tokens and client secrets, SMTP passwords, and TOTP 2FA
+                    secrets—are encrypted at rest using <strong>AES-256-GCM</strong> with per-column authenticated
+                    data (AAD) and an external master key stored outside the database. Admin sessions, single-use
+                    Magic Links, and backup recovery codes are stored only as <strong>SHA-256 hashes</strong>. You may
+                    revoke Tracepano's access to your Google account at any time via the Settings panel or your Google
+                    Account security settings, and you may delete stored tours, traces, or uploaded media from the
+                    Admin panel.
                 </p>
 
                 <h2 class="h4 fw-bold mt-4 mb-2">5. Cookies &amp; Optional Analytics</h2>
