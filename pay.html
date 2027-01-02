@@ -227,9 +227,11 @@
 
     <script>
         (function () {
+            var LICENSE_PLAN = { priceId: 'pri_01mb999ry4kx10pabx098jwjqw', label: 'Tracepano License (€179/month + tax)' };
             var PLANS = {
-                pilot: { priceId: 'pri_01mb999rkedc8w8dv3yscntnzg', label: 'Tracepano 7-Day Pilot (€49 + tax)' },
-                pro:   { priceId: 'pri_01mb999ry4kx10pabx098jwjqw', label: 'Tracepano Pro (€179/month + tax)' }
+                pilot:   { priceId: 'pri_01mb999rkedc8w8dv3yscntnzg', label: 'Tracepano 7-Day Pilot (€49 + tax)' },
+                license: LICENSE_PLAN,
+                pro:     LICENSE_PLAN
             };
 
             var params = new URLSearchParams(window.location.search);
